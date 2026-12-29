@@ -1,9 +1,11 @@
-const CACHE_NAME = 'pocket-timer-v1';
+const CACHE_NAME = 'pocket-timer-v2';
 const ASSETS = [
   './',
   './index.html',
   './manifest.json',
-  './sw.js'
+  './sw.js',
+  './icons/icon-192.png',
+  './icons/icon-512.png'
 ];
 
 self.addEventListener('install', (event) => {
